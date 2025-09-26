@@ -1,0 +1,6 @@
+@login_using_jwt_HostAddress = http://localhost:5238
+
+GET {{login_using_jwt_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
